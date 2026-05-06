@@ -1,0 +1,44 @@
+# PyTorch & 相关
+--extra-index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+torchaudio==2.6.0+cu124
+timm>=0.8.13                # 在模型中有使用
+
+# 数值计算与图像处理
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+opencv-contrib-python>=4.8.1.78
+albumentations>=1.4.2
+Pillow>=9.5.0
+mtcnn                       # 人脸检测
+mediapipe                   # 人脸/姿态检测
+
+# NLP / RAG
+transformers>=4.56.0
+sentence-transformers>=2.2.2
+jieba>=0.42.1
+langchain>=0.0.340
+faiss-gpu>=1.7.2            # 向量检索
+
+# Web 服务
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+pydantic                     # fastapi 依赖
+python-multipart             # 文件上传支持
+gradio>=4.0.0
+
+# 数据库
+pymssql>=2.2.8
+
+# 可视化 / 评估
+matplotlib>=3.7.1
+seaborn>=0.12.2
+tqdm>=4.65.0
+
+# 其它
+passlib>=1.7.4              # 在 test.py 中用于密码哈希
+
+# 可选组件（根据需要再安装）
+dashscope                    # Web UI 中的阿里云增强功能

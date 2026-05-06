@@ -27,3 +27,5 @@ yarn-error.log*
 data
 *.zip
 *.tar.gz
+
+models/
